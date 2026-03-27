@@ -551,7 +551,7 @@ function HealthSection() {
                   <h3 className="font-bold mb-1">Mental Health Boost</h3>
                   <p className="text-[#6B7A6B] text-sm">
                     Studies show that seeing greenery indoors reduces stress by 37% and improves 
-                    focus and creativity. Your personal oasis of calm.
+                    focus and creativity. Your personal greenspace sanctuary.
                   </p>
                 </div>
               </div>
