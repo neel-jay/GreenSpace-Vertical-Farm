@@ -3,9 +3,100 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GreenSpace Vertical Farming</title>
+    <meta name="theme-color" content="#FAFAF8" />
+    <meta name="description" content="GreenSpace Vertical Farming — Premium indoor vertical gardens for your home. Grow fresh, pesticide-free greens year-round with smart hydroponic systems." />
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="GreenSpace Vertical Farming — Grow Your Own Fresh Future" />
+    <meta property="og:description" content="Premium indoor vertical gardens. Smart hydroponic systems for fresh, pesticide-free greens at home." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://greenspace.in" />
+    <meta property="og:image" content="https://greenspace.in/hero_corner_garden.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://greenspace.in" />
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "GreenSpace Vertical Farming",
+          "url": "https://greenspace.in",
+          "logo": "https://greenspace.in/hero_corner_garden.jpg",
+          "description": "Premium indoor vertical gardens. Smart hydroponic systems for fresh, pesticide-free greens at home.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-20-4012-8844",
+            "contactType": "customer service"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "name": "GreenSpace Vertical Farming",
+          "url": "https://greenspace.in",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://greenspace.in/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Sprout Starter",
+          "description": "Entry-level vertical garden system with 12 plant slots, auto-timer LED grow lights, and self-watering reservoir. Perfect for beginners.",
+          "offers": {
+            "@type": "Offer",
+            "price": "8500",
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Garden Pro",
+          "description": "Mid-tier vertical garden with 32 plant slots, full-spectrum LED lighting, programmable nutrient dosing, and mobile app connectivity.",
+          "offers": {
+            "@type": "Offer",
+            "price": "18500",
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Eden Elite",
+          "description": "Premium 64-slot vertical garden with multi-spectrum LEDs, automated climate control, voice assistant integration, and premium oak frame.",
+          "offers": {
+            "@type": "Offer",
+            "price": "45000",
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock"
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <title>GreenSpace Vertical Farming — Premium Indoor Gardens</title>
   </head>
   <body>
+    <a href="#main-content" class="skip-link" tabindex="1">
+      Skip to main content
+    </a>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
